@@ -1,4 +1,4 @@
-# Hi 👋, I'm 😎 Bazil Jani  
+Hi 👋, I'm 😎 Bazil Jani  
 A passionate frontend developer from India  
 
 - 🌱 I’m currently learning **Reactjs**  
